@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#081225">
+<title>RAES_ARAB-MD</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand"><div class="mark">RA</div><div><b>RAES_ARAB-MD</b><small>پنل مدیریت ربات</small></div></div>
+    <nav>
+      <a class="active" href="#home">▦ <span>داشبورد</span></a>
+      <a href="#send">✉ <span>ارسال پیام</span></a>
+      <a href="#commands">⌘ <span>دستورات</span></a>
+      <a href="#settings">⚙ <span>تنظیمات</span></a>
+      <a href="#about">ⓘ <span>درباره ما</span></a>
+    </nav>
+    <div class="side-note">نسخه 2.0 · موبایل و کمپیوتر</div>
+  </aside>
+
+  <main>
+    <header id="home">
+      <div><div class="muted tiny">خوش آمدی به پنل</div><h1>داشبورد ربات</h1></div>
+      <div class="status"><i id="led"></i><span id="state">در حال بررسی</span></div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy"><span class="kicker">YOUR WHATSAPP ASSISTANT</span>
+        <h2>مدیریت هوشمند<br>RAES_ARAB-MD</h2>
+        <p>همه بخش‌های ربات در یک پنل ساده و منظم.</p>
+        <a class="primary-link" href="#send">شروع مدیریت <b>←</b></a>
+      </div><div class="hero-logo">RA</div>
+    </section>
+
+    <section class="stats">
+      <article><span>وضعیت اتصال</span><b id="connection">بررسی...</b><small>WhatsApp Cloud API</small></article>
+      <article><span>پیام دریافت‌شده</span><b id="received">۰</b><small>از زمان اجرای سرور</small></article>
+      <article><span>پیام فرستاده‌شده</span><b id="sent">۰</b><small>از زمان اجرای سرور</small></article>
+    </section>
+
+    <section class="panel" id="send">
+      <div class="heading"><div><h3>ارسال پیام</h3><p>پیام از طریق اتصال رسمی Meta ارسال می‌شود.</p></div><span class="chip">پیام‌رسانی</span></div>
+      <form id="sendForm">
+        <label for="to">شماره گیرنده با کود کشور</label>
+        <input id="to" inputmode="numeric" placeholder="مثال: 937XXXXXXXX" autocomplete="off" required>
+        <label for="message">متن پیام</label>
+        <textarea id="message" rows="4" placeholder="پیام خود را بنویس..." required></textarea>
+        <button id="sendBtn">ارسال پیام</button><div id="result" class="result" role="status"></div>
+      </form>
+    </section>
+
+    <section class="panel" id="commands">
+      <div class="heading"><div><h3>دستورات ربات</h3><p>منوی نمونه برای نسخه ابتدایی</p></div></div>
+      <div class="cmd"><code>menu</code><span>نمایش منوی اصلی</span></div>
+      <div class="cmd"><code>!ping</code><span>بررسی فعال‌بودن ربات</span></div>
+      <div class="cmd"><code>!help</code><span>راهنمای استفاده</span></div>
+    </section>
+
+    <section class="panel" id="settings">
+      <h3>تنظیمات اتصال</h3>
+      <p>برای فعال‌شدن واتساپ، اطلاعات رسمی WhatsApp Cloud API باید توسط صاحب حساب واجد شرایط در فایل <code>.env</code> تنظیم شود.</p>
+      <div class="notice">این پنل فعلاً رابط مدیریت است. برای کارکرد واقعی، حساب رسمی Meta، شماره تجارتی، Webhook عمومی HTTPS و تنظیمات امنیتی لازم است. توکن و رمز را در این صفحه وارد نکن.</div>
+    </section>
+
+    <section class="panel about" id="about"><div class="mark">RA</div><div><h3>درباره RAES_ARAB-MD</h3><p>پنل مدیریت با تم آبی و مشکی؛ سازگار با موبایل و کمپیوتر.</p></div></section>
+    <footer>© 2026 RAES_ARAB-MD</footer>
+  </main>
+</div>
+
+<nav class="mobile-nav">
+  <a href="#home"><b>▦</b><span>خانه</span></a>
+  <a href="#send"><b>✉</b><span>پیام</span></a>
+  <a href="#commands"><b>⌘</b><span>دستورات</span></a>
+  <a href="#settings"><b>⚙</b><span>تنظیمات</span></a>
+</nav>
+<script src="/app.js"></script>
+</body></html>
